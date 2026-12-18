@@ -1075,6 +1075,9 @@
                     "is_mandatory": true,
                     "type": "AUDIT_DETAILS"
                 }
+            },
+            "invariants": {
+                "Commit_audit_system_id_valid": "for_all v in versions | repository (v.namespace).object (v).commit_audit.system_id.is_equal (audit.system_id)"
             }
         },
         "VERSION": {
